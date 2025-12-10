@@ -1,0 +1,2 @@
+total_experiments,best_train_ratio,best_test_accuracy,avg_generalization_gap
+4,0.8,0.915,0.0173508241087964
